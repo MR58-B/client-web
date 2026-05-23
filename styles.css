@@ -1,0 +1,99 @@
+.navbar-brand{
+    color: yellow;
+}
+.social-icons a {
+    color: white;
+    margin-left: 10px;
+    font-size: 18px;
+}
+body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #111;
+      color: white;
+      text-align: center;
+    }
+
+    .hero-section {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('assets/bagstore.webp');
+    background-size: cover;
+    background-position: center;
+    }
+    #hero2 {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('assets/yeezy.png');
+    background-size: cover;
+    background-position: center;
+    }
+
+    .word{
+      margin-left: 30px;
+      margin-top: 50px;
+      color: gray;
+    }
+
+    .carousel {
+      position: relative;
+      max-width: 800px;
+      margin: 20px auto;
+      overflow: hidden;
+      border-radius: 10px;
+    }
+
+    .slides {
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .slide {
+      min-width: 100%;
+      position: relative;
+    }
+
+    .slide img {
+      height: 400px;
+      width: 100%;
+      display: block;
+    }
+
+    .caption {
+      position: absolute;
+      bottom: 20px;
+      left: 20px;
+      background: rgba(0,0,0,0.6);
+      padding: 10px 15px;
+      border-radius: 5px;
+      font-size: 18px;
+    }
+
+    .indicators {
+      position: absolute;
+      bottom: 10px;
+      width: 100%;
+      text-align: center;
+    }
+
+    .dot {
+      height: 12px;
+      width: 12px;
+      margin: 5px;
+      display: inline-block;
+      background-color: #bbb;
+      border-radius: 50%;
+      cursor: pointer;
+    }
+
+    .active {
+      background-color: #fff;
+    }
+
+ .image-container{
+    transition: 0.5s;
+}
+
+.image-container:hover{
+    transform: scale(1.05);
+}

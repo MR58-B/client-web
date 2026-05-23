@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+
+   <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+      <img src="assets\pphb.png" alt="Avatar Logo" style="width:40px;" class="rounded-pill"> 
+    </a>
+    <a class="navbar-brand" href="">Bateluer Collection</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mynavbar">
+      <ul class="navbar-nav me-auto">
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Link</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Link</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="javascript:void(0)">Link</a>
+        </li>
+      </ul>
+      
+    </div>
+      
+        <div class="social-icons">
+        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+        <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+    
+      </div>
+  </div>
+
+</nav>
+
+<!-- Hero Section -->
+<section class="hero-section text-center text-white d-flex align-items-center">
+    <div class="container">
+        <h1 id="dynamicText" class="display-4 fw-bold">Welcome to B@teluer Collections</h1>
+        <p class="lead">Find the best bags from top brands</p>
+
+        <button class="btn btn-warning btn-lg mt-3" onclick="changeText()">
+            Click Me
+        </button>
+    </div>
+</section>
+
+<h2>Handbags</h2>
+
+<div class="row">
+  <div class="col-sm-3">
+    <img src="assets\bag.webp" class="img-thumbnail" alt="Cinque Terre">
+  </div>
+  <div class="col-sm-3">
+    <img src="assets\bag5.webp" class="img-thumbnail" alt="Cinque Terre">
+  </div>
+  <div class="col-sm-3">
+    <img src="assets\bag4.webp" class="img-thumbnail" alt="Cinque Terre">
+  </div>
+  <div class="col-sm-3">
+    <img src="assets\bag6.jpg" class="img-thumbnail" alt="Cinque Terre">
+  </div>
+</div> 
+
+
+<section class="container my-5">
+    <h2 class="text-center mb-4">Featured Handbags</h2>
+
+    <div class="row g-6">
+
+        <div class="col-md-3">
+            <div class="card shadow h-100">
+                <img src="assets\bag2.webp" class="card-img-top" alt="Nike Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Nike Air Max</h5>
+                    <p class="card-text">Comfortable and stylish running shoe.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">ksh1500</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow h-100">
+                <img src="assets\bag7.webp" class="card-img-top" alt="Adidas Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Adidas Ultraboost</h5>
+                    <p class="card-text">Modern design with premium comfort.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">ksh1200</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card shadow h-100">
+                <img src="assets\bag4.webp" class="card-img-top" alt="Puma Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Puma Runner</h5>
+                    <p class="card-text">Perfect for sports and daily wear.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">ksh1300</button>
+                </div>
+            </div>
+        </div> 
+
+         <div class="col-md-3">
+            <div class="card shadow h-100">
+                <img src="assets\bag2.webp" class="card-img-top" alt="Nike Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Nike Air Max</h5>
+                    <p class="card-text">Comfortable and stylish running shoe.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">ksh1400</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<div class="row">
+  <div class="col-sm-4">
+    <h1 class="word">Luxurious Leather bags</h1>
+    <p class="word">Discover the latest trendy bags in Kenya at Bateluer Collection! Shop high-quality handbags, tote bags, laptop bags, travel bags, lunch bags</p>
+    <p class="word">Discover stylish handbags for every occasion at Bateluer Collections in Kenya.</p>
+  </div>
+  <div class="col-sm-8">
+ <div class="carousel">
+  <div class="slides" id="slides">
+
+    <div class="slide">
+      <img src="assets\bag8.jpg">
+      <div class="caption">Women Handbags</div>
+    </div>
+
+    <div class="slide">
+      <img src="assets\bag12.webp">
+      <div class="caption">Leather Handbags</div>
+    </div>
+
+    <div class="slide">
+      <img src="assets\bag11.webp" height="">
+      <div class="caption">Hike Backpack</div>
+    </div>
+
+  <div class="indicators" id="indicators"></div>
+</div>
+</div>
+
+  </div>
+</div>
+
+
+
+    
+
+<section id="hero2" class="hero-section text-center text-white d-flex align-items-center">
+    <div class="container">
+        <h1 class="display-4 fw-bold"> B@teluer Collections</h1>
+        <p class="lead">Find the best Open Shoes</p>
+
+        <button class="btn btn-warning btn-lg mt-3" onclick="showWelcomeMessage()">
+            Click for Welcome Message
+        </button>
+    </div>
+</section>
+
+<h1>Open Shoes</h1>
+<div class="row">
+  <div class="col-sm-3">
+    <img src="assets\slide.webp" class="img-thumbnail" height="700px" alt="Cinque Terre" >
+  </div>
+  <div class="col-sm-3">
+    <img src="assets\slide2.webp" class="img-thumbnail" height="700px" alt="Cinque Terre" >
+  </div>
+  <div class="col-sm-3">
+    <img src="assets\zara2.webp" class="img-thumbnail" height="700px" alt="Cinque Terre" >
+  </div>
+  <div class="col-sm-3">
+    <img src="assets\zara.webp" class="img-thumbnail" height="700px" alt="Cinque Terre" >
+  </div>
+</div> 
+
+
+<section class="container my-5">
+    <h2 class="text-center mb-4">Featured Shoes</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="assets\slide.webp" class="card-img-top" alt="Nike Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Nike Air Max</h5>
+                    <p class="card-text">Comfortable and stylish running shoe.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">ksh1500</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="assets\slide2.webp" class="card-img-top" alt="Adidas Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Adidas Ultraboost</h5>
+                    <p class="card-text">Modern design with premium comfort.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">ksh1500</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="assets\zara.webp" class="card-img-top" alt="Puma Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Puma Runner</h5>
+                    <p class="card-text">Perfect for sports and daily wear.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">ksh1500</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="container my-5">
+    <h2 class="text-center mb-4">Featured Shoes</h2>
+
+    <div class="row g-4">
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="assets\airmax.webp" class="card-img-top" alt="Nike Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Nike Air Max</h5>
+                    <p class="card-text">Comfortable and stylish running shoe.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="assets\adidas2.webp" class="card-img-top" alt="Adidas Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Adidas Ultraboost</h5>
+                    <p class="card-text">Modern design with premium comfort.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card shadow h-100">
+                <img src="assets\puma4.webp" class="card-img-top" alt="Puma Shoe">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Puma Runner</h5>
+                    <p class="card-text">Perfect for sports and daily wear.</p>
+                    <button class="btn btn-dark" onclick="buyAlert()">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+ <div class="table-responsive">
+        <table class="table table-bordered table-striped text-center">
+            <thead class="table-dark">
+                <tr>
+                    <th>Days</th>
+                    <th>Open</th>
+                    <th>Closed</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Monday</td>
+                    <td>9.00am</td>
+                    <td>5.00pm</td>
+                </tr>
+                <tr>
+                    <td>Tuesday</td>
+                    <td>9.00am</td>
+                    <td>5.00pm</td>
+                </tr>
+                <tr>
+                    <td>Wednesday</td>
+                    <td>9.00am</td>
+                    <td>5.00pm</td>
+                </tr>
+                <tr>
+                    <td>Thursday</td>
+                    <td>9.00am</td>
+                    <td>5.00pm</td>
+                </tr>
+                <tr>
+                    <td>Friday</td>
+                    <td>9.00am</td>
+                    <td>6.00pm</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+<p>Visit our stall at platinum plaza building Nairobi CBD</p>
+<p>call +254 700 000000 </p>
+
+<!-- Contact Information -->
+
+<footer class="bg-secondary text-white text-center py-3">
+    <div class="row">
+  <div class="col-sm-4">
+     <h4>Phone</h4>
+    <p>+254 700 000000</p>
+  </div>
+  <div class="col-sm-4">
+    <h4>Email</h4>
+    <p>info@shoestore.com</p>
+ </div>
+  <div class="col-sm-4">
+    <h4>Location</h4>
+    <p>Nairobi, Kenya</p>
+    <p>Platinum Plaza</p>
+  </div>
+  <div class="col-sm-3"></div>
+</div>
+   
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
